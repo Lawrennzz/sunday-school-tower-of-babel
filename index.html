@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="主日学官方课程：巴别塔事件。适合1到8岁。" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>主日学 · 巴别塔事件 | 1–8岁</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261229a" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-bar">
+    <div class="site-bar__inner">
+      <a class="brand-link" href="#home" data-nav="home">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36">
+            <circle cx="20" cy="20" r="18" fill="#8B4A2B"/>
+            <path d="M14 30h12V22h-3v-4h-2v-4h-2v4h-2v4h-3v8z" fill="#F4E4A6"/>
+            <path d="M16 18h8" stroke="#E8C547" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M15 22h10" stroke="#E8C547" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <p class="brand-name">主日学 Sunday School</p>
+          <p class="brand-tag">巴别塔事件 · 官方教材</p>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">菜单</button>
+        <button type="button" class="btn-fullscreen" id="btn-fullscreen" aria-pressed="false" title="投影仪全屏 (F)">
+          <span class="btn-fullscreen__icon" aria-hidden="true">⛶</span>
+          <span class="btn-fullscreen__label">全屏</span>
+        </button>
+      </div>
+      <nav class="top-nav" id="site-nav" aria-label="课程导航">
+        <a href="#home" data-nav="home">1 首页</a>
+        <a href="#worship" data-nav="worship">2 赞美</a>
+        <a href="#story" data-nav="story">3 故事</a>
+        <a href="#verse" data-nav="verse">4 金句</a>
+        <a href="#game" data-nav="game">5 游戏</a>
+        <a href="#copy" data-nav="copy">6 抄写</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page is-active" id="page-home" data-page="home" aria-label="首页">
+      <div class="hero">
+        <div class="hero__media">
+          <img src="assets/new-story-4.png" alt="示拿平原上高耸的巴别塔" width="1200" height="900" />
+          <div class="hero__shade" aria-hidden="true"></div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__eyebrow" id="home-eyebrow">本周课程 · 创世记 11 · 耶利米哀歌 3:25</p>
+          <h1 class="hero__title">巴别塔事件</h1>
+          <p class="hero__lead">按顺序点按钮，一站一站玩。</p>
+          <div class="level-switch" role="group" aria-label="年级">
+            <button type="button" class="level-btn is-on" data-level="young" id="level-young">啓幼級 · 1–6岁</button>
+            <button type="button" class="level-btn" data-level="older" id="level-older">初小級 · 7–8岁</button>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#story" data-nav="story">打开故事书</a>
+            <a class="btn btn--ghost" href="#worship" data-nav="worship">先唱诗歌</a>
+          </div>
+        </div>
+      </div>
+      <div class="section-buttons" aria-label="课程顺序按钮">
+        <a class="section-btn section-btn--home" href="#home" data-nav="home"><span>1</span><strong>首页</strong><em>开始上课</em></a>
+        <a class="section-btn section-btn--worship" href="#worship" data-nav="worship"><span>2</span><strong>赞美</strong><em>练习三首歌</em></a>
+        <a class="section-btn section-btn--story" href="#story" data-nav="story"><span>3</span><strong>故事</strong><em>圣经故事书</em></a>
+        <a class="section-btn section-btn--verse" href="#verse" data-nav="verse"><span>4</span><strong>金句</strong><em id="home-verse-card">耶和华必施恩给他</em></a>
+        <a class="section-btn section-btn--game" href="#game" data-nav="game"><span>5</span><strong>游戏</strong><em>三个小游戏</em></a>
+        <a class="section-btn section-btn--copy" href="#copy" data-nav="copy"><span>6</span><strong>抄写</strong><em>大字跟着抄</em></a>
+      </div>
+    </section>
+
+    <section class="page" id="page-worship" data-page="worship" aria-label="赞美敬拜" hidden>
+      <div class="page-shell page-shell--worship">
+        <header class="page-head">
+          <p class="page-kicker">第 2 站 · 练习三首歌</p>
+          <h2>赞美敬拜</h2>
+          <p>点歌名切换，三首都练一练。</p>
+        </header>
+
+        <div class="worship-picks" id="worship-picks" role="tablist" aria-label="选歌练习"></div>
+
+        <h3 class="worship-now" id="worship-title">1. 美好的创造</h3>
+        <div class="worship-frame" id="worship-frame">
+          <iframe
+            class="worship-iframe"
+            id="worship-iframe"
+            title="赞美敬拜影片"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            hidden
+          ></iframe>
+          <a class="worship-yt-open" id="worship-yt-open" href="https://www.youtube.com/watch?v=_AEfTT4Etow" target="_blank" rel="noopener noreferrer">
+            <img id="worship-yt-thumb" src="https://i.ytimg.com/vi/_AEfTT4Etow/hqdefault.jpg" alt="美好的创造" />
+            <span>播放这首歌</span>
+          </a>
+        </div>
+        <p class="worship-open-note" id="worship-open-note">点播放会打开 YouTube。请跟着影片一起唱。</p>
+        <div class="worship-fs-actions">
+          <button type="button" class="btn btn--primary" id="worship-fullscreen">全屏播放</button>
+        </div>
+
+        <div class="worship-lyrics" id="worship-lyrics" aria-live="polite"></div>
+
+        <aside class="teacher-tip">
+          <p class="teacher-tip__label">讲师怎么讲</p>
+          <p>请小朋友站起来拍手唱歌。点「播放这首歌」会打开 YouTube。可以打开字幕，一边看一边唱。</p>
+        </aside>
+        <p class="worship-credit">影片来自赞美之泉儿童频道 · 课堂练习使用</p>
+        <div class="page-nav-btns flip-actions">
+          <button type="button" class="btn btn--ghost-dark" id="worship-prev" disabled>← 上一首</button>
+          <button type="button" class="btn btn--primary" id="worship-next">下一首 →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page page--storybook" id="page-story" data-page="story" aria-label="故事" hidden>
+      <h2 class="visually-hidden" id="story-title">故事</h2>
+      <p class="visually-hidden" id="story-step-label">第 1 页 / 共 7 页</p>
+      <div class="bak-story" id="flipbook-frame">
+        <figure class="bak-story__art">
+          <img id="story-img" src="assets/new-story-1.png" alt="" />
+        </figure>
+
+        <div class="bak-scroll" id="bak-scroll" hidden>
+          <div class="bak-scroll__paper">
+            <p class="bak-scroll__kicker" id="story-page-left">1 / 7</p>
+            <div class="story-text" id="story-text"></div>
+            <div class="story-words" id="story-words" hidden></div>
+            <p class="story-word-detail" id="story-word-detail" hidden></p>
+            <p class="story-ask" id="story-ask" hidden></p>
+            <aside class="teacher-tip teacher-tip--story" id="teacher-tip" aria-label="讲师提示">
+              <p class="teacher-tip__label">讲师怎么讲</p>
+              <p id="teacher-tip-body"></p>
+            </aside>
+          </div>
+        </div>
+
+        <p class="bak-hint" id="story-read-hint">点书本，打开文字</p>
+
+        <button type="button" class="bak-arrow bak-arrow--prev" id="story-prev" aria-label="上一页" disabled>
+          <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><path d="M28 10L14 24l14 14" fill="none" stroke="#3d8fd4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 10L24 24l14 14" fill="none" stroke="#3d8fd4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="bak-arrow bak-arrow--next" id="story-next" aria-label="下一页">
+          <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><path d="M10 10l14 14-14 14" fill="none" stroke="#3d8fd4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 10l14 14-14 14" fill="none" stroke="#3d8fd4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="bak-round bak-round--book" id="story-book-btn" aria-pressed="false" aria-label="打开或收起故事文字">
+          <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true">
+            <path d="M8 10h14c3 0 5 2 6 4 1-2 3-4 6-4h14v26H34c-3 0-5 1-6 3-1-2-3-3-6-3H8V10z" fill="#3d8fd4"/>
+            <path d="M24 14v24" stroke="#f4f7fb" stroke-width="2.4"/>
+          </svg>
+        </button>
+        <button type="button" class="bak-round bak-round--menu" id="story-menu-btn" aria-label="打开互动选单">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="page" id="page-verse" data-page="verse" aria-label="金句" hidden>
+      <div class="page-shell page-shell--verse">
+        <header class="page-head">
+          <p class="verse-sign" aria-hidden="true">金句 · Scripture</p>
+          <h2>小小金句</h2>
+          <p>一起读，再走金句小路。</p>
+          <div class="level-switch level-switch--page" role="group" aria-label="年级金句">
+            <button type="button" class="level-btn is-on" data-level="young">啓幼級 · 1–6岁</button>
+            <button type="button" class="level-btn" data-level="older">初小級 · 7–8岁</button>
+          </div>
+        </header>
+        <blockquote class="verse-quote">
+          <p class="verse-zh" id="verse-zh">「耶和华必施恩给他。」</p>
+          <p class="verse-en" id="verse-en">“The LORD is good to those who look to Him.”</p>
+          <cite id="verse-ref">——耶利米哀歌三 25—— · Lamentations 3:25</cite>
+        </blockquote>
+        <div class="detail-box" style="margin-bottom:1.25rem">
+          <h3>金句小讲解</h3>
+          <p id="verse-explain-1">人骄傲建造巴别塔，神却看顾等候祂的人。</p>
+          <p id="verse-explain-2">我们抬头仰望耶和华，祂必施恩。</p>
+        </div>
+        <div class="verse-actions">
+          <button type="button" class="btn btn--primary" id="speak-verse">温柔读给我听</button>
+        </div>
+        <div class="path-game" id="path-game" aria-label="金句小路游戏">
+          <h3>金句小路</h3>
+          <p class="path-game__hint">按顺序点字，拼出金句。每点一个字会读给你听。有些字是小陷阱！</p>
+          <p class="path-game__build" id="path-build" aria-live="polite">请开始点字 →</p>
+          <div class="path-trail" id="path-trail" role="group" aria-label="小路字卡"></div>
+          <p class="path-game__feedback" id="path-feedback" hidden></p>
+          <div class="path-game__btns">
+            <button type="button" class="btn btn--ghost-dark" id="path-undo">回退一格</button>
+            <button type="button" class="btn btn--primary" id="path-reset">再玩一次</button>
+          </div>
+        </div>
+        <div class="page-nav-btns">
+          <a class="btn btn--primary" href="#game" data-nav="game">下一页：游戏</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-game" data-page="game" aria-label="游戏" hidden>
+      <div class="page-shell page-shell--games">
+        <header class="page-head">
+          <p class="page-kicker">第 5 站</p>
+          <h2>选一个游戏</h2>
+          <p>三个游戏，选一个来玩。</p>
+        </header>
+
+        <div class="game-picks" id="game-picks">
+          <button type="button" class="game-pick" data-game="search">
+            <strong>找词语</strong>
+            <em>在格子里找出今天的词</em>
+          </button>
+          <button type="button" class="game-pick" data-game="trivia">
+            <strong>圣经问答</strong>
+            <em>听问题，选出对的答案</em>
+          </button>
+          <button type="button" class="game-pick" data-game="scramble">
+            <strong>金句重组</strong>
+            <em>把打乱的字排回金句</em>
+          </button>
+        </div>
+
+        <div class="game-stage" id="game-search" hidden>
+          <h3>找词语</h3>
+          <p class="game-stage__hint">先点一个字，再点最后一个字，连成词语。</p>
+          <p class="search-words" id="search-word-list"></p>
+          <div class="search-grid" id="search-grid" role="grid" aria-label="找词语格子"></div>
+          <p class="game-feedback" id="search-feedback" hidden></p>
+          <button type="button" class="btn btn--ghost-dark" id="search-reset">再玩一次</button>
+        </div>
+
+        <div class="game-stage" id="game-trivia" hidden>
+          <h3>圣经问答</h3>
+          <p class="trivia-count" id="trivia-count">第 1 题 / 共 5 题</p>
+          <p class="trivia-question" id="trivia-question"></p>
+          <div class="trivia-answers" id="trivia-answers"></div>
+          <p class="game-feedback" id="trivia-feedback" hidden></p>
+        </div>
+
+        <div class="game-stage" id="game-scramble" hidden>
+          <h3>金句重组</h3>
+          <p class="game-stage__hint">按金句顺序点字。</p>
+          <p class="path-game__build" id="scramble-build">请开始点字 →</p>
+          <div class="path-trail" id="scramble-trail"></div>
+          <p class="game-feedback" id="scramble-feedback" hidden></p>
+          <button type="button" class="btn btn--ghost-dark" id="scramble-reset">再玩一次</button>
+        </div>
+
+        <div class="page-nav-btns">
+          <button type="button" class="btn btn--ghost-dark" id="game-back" hidden>回游戏选单</button>
+          <a class="btn btn--primary" href="#copy" data-nav="copy">下一页：抄写</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-copy" data-page="copy" aria-label="金句抄写" hidden>
+      <div class="page-shell page-shell--copy">
+        <header class="page-head">
+          <p class="page-kicker">第 6 站</p>
+          <h2>金句抄写</h2>
+          <p>看大句子，在纸上慢慢抄写。</p>
+        </header>
+
+        <div class="level-switch level-switch--page" role="group" aria-label="年级抄写">
+          <button type="button" class="level-btn is-on" data-level="young">啓幼級 · 1–6岁</button>
+          <button type="button" class="level-btn" data-level="older">初小級 · 7–8岁</button>
+        </div>
+        <div class="copy-stage copy-stage--sentence">
+          <p class="copy-stage__hint">请抄写这一句</p>
+          <p class="copy-sentence" id="copy-zh">「耶和华必施恩给他。」</p>
+          <p class="copy-sentence-en" id="copy-en">“The LORD is good to those who look to Him.”</p>
+          <p class="copy-ref" id="copy-ref">——耶利米哀歌三 25—— · Lamentations 3:25</p>
+          <div class="copy-lines copy-lines--wide" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn--primary" id="speak-copy">温柔读给我听</button>
+
+        <aside class="teacher-tip">
+          <p class="teacher-tip__label">讲师怎么讲</p>
+          <p>把整句读一次，再请小朋友看着大字慢慢抄在纸上。可以说：「一整句写下来哦。」</p>
+        </aside>
+
+        <div class="page-nav-btns">
+          <a class="btn btn--primary" href="#home" data-nav="home">回首页</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>主日学官方课程</strong> · 巴别塔事件 · 1–8 岁</p>
+    <p class="safe-note">内容依据创世记 11、耶利米哀歌 3:25 · 不含广告 · 不含追踪</p>
+  </footer>
+
+  <button type="button" class="fs-exit" id="fs-exit" hidden>退出全屏 · Esc</button>
+
+  <div class="bak-menu" id="section-menu" hidden>
+    <div class="bak-menu__panel" role="dialog" aria-modal="true" aria-labelledby="section-menu-title">
+      <button type="button" class="bak-sheet__close" id="section-menu-close" aria-label="关闭选单">×</button>
+      <h2 id="section-menu-title">按顺序上课</h2>
+      <div class="section-buttons section-buttons--menu">
+        <a class="section-btn section-btn--home" href="#home" data-nav="home"><span>1</span><strong>首页</strong><em>开始上课</em></a>
+        <a class="section-btn section-btn--worship" href="#worship" data-nav="worship"><span>2</span><strong>赞美</strong><em>三首歌</em></a>
+        <a class="section-btn section-btn--story" href="#story" data-nav="story"><span>3</span><strong>故事</strong><em>圣经故事书</em></a>
+        <a class="section-btn section-btn--verse" href="#verse" data-nav="verse"><span>4</span><strong>金句</strong><em>圣经宝石</em></a>
+        <a class="section-btn section-btn--game" href="#game" data-nav="game"><span>5</span><strong>游戏</strong><em>三个小游戏</em></a>
+        <a class="section-btn section-btn--copy" href="#copy" data-nav="copy"><span>6</span><strong>抄写</strong><em>金句抄写</em></a>
+      </div>
+      <p class="menu-teacher-label">老师需要时再按</p>
+      <button type="button" class="btn btn--primary" id="open-prayer">祷告</button>
+    </div>
+  </div>
+
+  <div class="prayer-pop" id="prayer-pop" hidden>
+    <div class="prayer-pop__card" role="dialog" aria-modal="true" aria-labelledby="prayer-pop-title">
+      <button type="button" class="bak-sheet__close" id="prayer-pop-close" aria-label="关闭祷告">×</button>
+      <h2 id="prayer-pop-title">一起祷告</h2>
+      <img src="assets/new-pray.png" alt="小朋友一起祷告" />
+      <p>老师可以自由带领祷告。小朋友合起小手就好。</p>
+    </div>
+  </div>
+
+  <div class="bible-gem" id="bible-gem" hidden>
+    <div class="bible-gem__card" role="dialog" aria-modal="true" aria-labelledby="bible-gem-title">
+      <button type="button" class="bible-gem__close" id="bible-gem-close" aria-label="关闭">×</button>
+      <p class="bible-gem__title" id="bible-gem-title">你找到圣经宝石！</p>
+      <p class="bible-gem__name">谦卑</p>
+      <img src="assets/new-lesson.png" alt="小朋友抬头仰望耶和华" />
+      <div class="bible-gem__banner">耶利米哀歌 3:25</div>
+      <p class="bible-gem__verse" id="bible-gem-verse">「耶和华必施恩给他。」</p>
+      <button type="button" class="btn btn--primary" id="bible-gem-continue">去学金句</button>
+    </div>
+  </div>
+
+  <button type="button" class="float-menu" id="float-menu" aria-label="打开互动选单">☰</button>
+
+  <script src="app.js?v=20261229a"></script>
+</body>
+</html>
